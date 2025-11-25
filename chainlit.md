@@ -1,0 +1,1 @@
+Adabı Muaşeret kitabı ve doğal dil işleme modeli kullanımıyla ahlak:
