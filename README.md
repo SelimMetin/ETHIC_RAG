@@ -23,13 +23,12 @@ Students facing an ethical dilemma, such as whether to report a friend for cheat
 
 ## Results
 
-See the INTED 2026 paper for full methodology and results. In summary:
+Full methodology and results are reported in the INTED 2026 paper. In summary, on a 50-question test set:
 
-- **Retrieval:** Recall@k = 0.96, MRR = 0.92
-- **Human evaluation:** 98% of answers rated accurate on 50 ethics questions
-- **Student testing:** About thirty students tried the assistant; their feedback led to prompt revisions so that it explores the reasoning behind different choices instead of presenting a single right answer.
+- **Retrieval:** Recall@k = 0.96, Precision@k = 0.772, MRR = 0.92
+- **Human evaluation:** 98% correctness and 100% relevance
 
-An out-of-scope test showed that strong retrieval scores do not guarantee grounded answers: asked about a triangle's interior angles, an earlier version answered "180 degrees" even though its sources did not support it. This motivated the source-only rule in the current prompt.
+The prompt instructs the assistant to answer only from the retrieved context. An additional out-of-scope test showed that it did not always comply: asked about a triangle's interior angles, it answered "180 degrees" even though its sources did not support that answer. Strong retrieval and accuracy scores therefore do not guarantee grounded answers, which points to the need for stronger abstention and groundedness checks.
 
 ## Setup
 
