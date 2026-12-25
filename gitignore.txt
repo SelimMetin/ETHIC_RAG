@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Source textbook (not redistributed)
+*.pdf
+
+# IDE settings
+.idea/
+.vscode/
+
+# Chainlit runtime files
+.files/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vector store
+chroma_db/
+.chroma/
+
+# OS
+.DS_Store
+Thumbs.db
